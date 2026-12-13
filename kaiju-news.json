@@ -2,5 +2,26 @@
   "recommend": "",
   "minimum": "",
   "seasonStart": "2026-12-14",
-  "news": []
+  "news": [
+    {
+      "id": 102,
+      "date": "2026-12-14",
+      "title": "シーズン1開始記念の配布",
+      "body": "迎撃戦のシーズン1が始まりました。開始を記念して、隕石のかけらを2,700個（ガチャ10連分）お配りします。",
+      "title_en": "Season 1 Launch Gift",
+      "body_en": "Boss Raid Season 1 has begun. To celebrate, here are 2,700 Meteor Shards (enough for a 10x pull).",
+      "gift": 2700,
+      "until": "2027-01-10"
+    },
+    {
+      "id": 101,
+      "date": "2026-12-14",
+      "title": "練習シーズンへのご参加ありがとうございました",
+      "body": "迎撃戦の練習シーズンは12月13日で終わりました。ご参加への感謝をこめて、隕石のかけらを2,700個（ガチャ10連分）お配りします。",
+      "title_en": "Thank You for Joining the Practice Season",
+      "body_en": "The Boss Raid Practice Season ended on December 13. As thanks for playing, here are 2,700 Meteor Shards (enough for a 10x pull).",
+      "gift": 2700,
+      "until": "2027-01-10"
+    }
+  ]
 }
