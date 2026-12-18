@@ -2,6 +2,7 @@
   "recommend": "1.0.3",
   "minimum": "",
   "seasonStart": "2026-12-14",
+  "weekly": { "from": "2026-12-12" },
   "news": [
     {
       "id": 102,
